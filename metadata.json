@@ -1,0 +1,6 @@
+{
+  "name": "F5 COMMAND CENTER",
+  "description": "Uma central de operações e diagnóstico empresarial em tempo real com interface de inteligência artificial de ficção tecnológica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
